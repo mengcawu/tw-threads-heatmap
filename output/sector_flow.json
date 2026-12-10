@@ -1,66 +1,66 @@
 {
-  "report_date": "2026-12-08",
+  "report_date": "2026-12-09",
   "sectors": [
     {
-      "sector": "半導體",
-      "net_buy_value_twd": 3116295270.0,
-      "stocks": [
-        {
-          "code": "2449",
-          "name": "京元電子",
-          "net_buy_value_twd": 929865364.0
-        },
-        {
-          "code": "2303",
-          "name": "聯電",
-          "net_buy_value_twd": 470988911.0
-        },
-        {
-          "code": "6770",
-          "name": "力積電",
-          "net_buy_value_twd": 328258304.0
-        }
-      ]
-    },
-    {
       "sector": "電子零組件",
-      "net_buy_value_twd": 2621478394.0,
+      "net_buy_value_twd": 1837452883.0,
       "stocks": [
-        {
-          "code": "3653",
-          "name": "健策",
-          "net_buy_value_twd": 862959680.0
-        },
         {
           "code": "6805",
           "name": "富世達",
-          "net_buy_value_twd": 306999720.0
+          "net_buy_value_twd": 507121680.0
         },
         {
-          "code": "4958",
-          "name": "臻鼎-KY",
-          "net_buy_value_twd": 179047566.0
+          "code": "6213",
+          "name": "聯茂",
+          "net_buy_value_twd": 305555404.0
+        },
+        {
+          "code": "2383",
+          "name": "台光電",
+          "net_buy_value_twd": 257054985.0
         }
       ]
     },
     {
-      "sector": "電腦及週邊設備",
-      "net_buy_value_twd": 2325367552.0,
+      "sector": "半導體",
+      "net_buy_value_twd": 1582092109.0,
       "stocks": [
         {
-          "code": "2382",
-          "name": "廣達",
-          "net_buy_value_twd": 348302175.0
+          "code": "3443",
+          "name": "創意",
+          "net_buy_value_twd": 944423480.0
         },
         {
-          "code": "6669",
-          "name": "緯穎",
-          "net_buy_value_twd": 281505735.0
+          "code": "3189",
+          "name": "景碩",
+          "net_buy_value_twd": 259533288.0
         },
         {
-          "code": "2377",
-          "name": "微星",
-          "net_buy_value_twd": 202934938.0
+          "code": "6239",
+          "name": "力成",
+          "net_buy_value_twd": 61299324.0
+        }
+      ]
+    },
+    {
+      "sector": "塑膠",
+      "net_buy_value_twd": 1395857113.0,
+      "stocks": [
+        {
+          "code": "1303",
+          "name": "南亞",
+          "net_buy_value_twd": 1341254616.0
+        },
+        {
+          "code": "1326",
+          "name": "台化",
+          "net_buy_value_twd": 48883544.0
+        },
+        {
+          "code": "1308",
+          "name": "亞聚",
+          "net_buy_value_twd": 2971892.0
         }
       ]
     }
