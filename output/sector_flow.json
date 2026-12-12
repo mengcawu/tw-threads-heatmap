@@ -1,66 +1,66 @@
 {
-  "report_date": "2026-12-10",
+  "report_date": "2026-12-11",
   "sectors": [
     {
-      "sector": "半導體",
-      "net_buy_value_twd": 11012752299.0,
-      "stocks": [
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "net_buy_value_twd": 6050812515.0
-        },
-        {
-          "code": "3661",
-          "name": "世芯-KY",
-          "net_buy_value_twd": 1140971520.0
-        },
-        {
-          "code": "2303",
-          "name": "聯電",
-          "net_buy_value_twd": 1066526971.0
-        }
-      ]
-    },
-    {
       "sector": "電子零組件",
-      "net_buy_value_twd": 4714889645.0,
+      "net_buy_value_twd": 4762113757.0,
       "stocks": [
-        {
-          "code": "2368",
-          "name": "金像電",
-          "net_buy_value_twd": 1551455324.0
-        },
-        {
-          "code": "2327",
-          "name": "國巨*",
-          "net_buy_value_twd": 1045740360.0
-        },
         {
           "code": "3653",
           "name": "健策",
-          "net_buy_value_twd": 476722500.0
+          "net_buy_value_twd": 1788625120.0
+        },
+        {
+          "code": "2383",
+          "name": "台光電",
+          "net_buy_value_twd": 772711600.0
+        },
+        {
+          "code": "6213",
+          "name": "聯茂",
+          "net_buy_value_twd": 555999106.0
         }
       ]
     },
     {
-      "sector": "通信網路",
-      "net_buy_value_twd": 1830012516.0,
+      "sector": "電腦及週邊設備",
+      "net_buy_value_twd": 2350805021.0,
       "stocks": [
         {
-          "code": "6285",
-          "name": "啟碁",
-          "net_buy_value_twd": 710251109.0
+          "code": "6669",
+          "name": "緯穎",
+          "net_buy_value_twd": 1194376400.0
         },
         {
-          "code": "2412",
-          "name": "中華電",
-          "net_buy_value_twd": 513339359.0
+          "code": "2382",
+          "name": "廣達",
+          "net_buy_value_twd": 439764288.0
         },
         {
-          "code": "5388",
-          "name": "中磊",
-          "net_buy_value_twd": 94113146.0
+          "code": "2376",
+          "name": "技嘉",
+          "net_buy_value_twd": 258987412.0
+        }
+      ]
+    },
+    {
+      "sector": "半導體",
+      "net_buy_value_twd": 1201351917.0,
+      "stocks": [
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "net_buy_value_twd": 354760890.0
+        },
+        {
+          "code": "2344",
+          "name": "華邦電",
+          "net_buy_value_twd": 346575339.0
+        },
+        {
+          "code": "6526",
+          "name": "達發",
+          "net_buy_value_twd": 222440501.0
         }
       ]
     }
