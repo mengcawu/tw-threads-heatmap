@@ -1,66 +1,66 @@
 {
-  "report_date": "2026-12-22",
+  "report_date": "2026-12-23",
   "sectors": [
     {
-      "sector": "半導體",
-      "net_buy_value_twd": 10383841492.0,
+      "sector": "電子零組件",
+      "net_buy_value_twd": 7657148326.0,
       "stocks": [
         {
-          "code": "2379",
-          "name": "瑞昱",
-          "net_buy_value_twd": 2817620800.0
+          "code": "3037",
+          "name": "欣興",
+          "net_buy_value_twd": 1420515012.0
         },
         {
-          "code": "6526",
-          "name": "達發",
-          "net_buy_value_twd": 1788537450.0
+          "code": "3653",
+          "name": "健策",
+          "net_buy_value_twd": 1071266560.0
         },
         {
-          "code": "2344",
-          "name": "華邦電",
-          "net_buy_value_twd": 1242031336.0
+          "code": "2368",
+          "name": "金像電",
+          "net_buy_value_twd": 1039797125.0
         }
       ]
     },
     {
-      "sector": "通信網路",
-      "net_buy_value_twd": 3652639454.0,
+      "sector": "半導體",
+      "net_buy_value_twd": 6841478258.0,
       "stocks": [
         {
-          "code": "6285",
-          "name": "啟碁",
-          "net_buy_value_twd": 1248053866.0
+          "code": "3443",
+          "name": "創意",
+          "net_buy_value_twd": 2111326110.0
         },
         {
-          "code": "3704",
-          "name": "合勤控",
-          "net_buy_value_twd": 674330054.0
+          "code": "2379",
+          "name": "瑞昱",
+          "net_buy_value_twd": 1929193736.0
         },
         {
-          "code": "3045",
-          "name": "台灣大",
-          "net_buy_value_twd": 482490860.0
+          "code": "2451",
+          "name": "創見",
+          "net_buy_value_twd": 1558094318.0
         }
       ]
     },
     {
       "sector": "電腦及週邊設備",
-      "net_buy_value_twd": 3648101759.0,
+      "net_buy_value_twd": 5743371090.0,
       "stocks": [
-        {
-          "code": "6669",
-          "name": "緯穎",
-          "net_buy_value_twd": 630613750.0
-        },
         {
           "code": "2382",
           "name": "廣達",
-          "net_buy_value_twd": 572474272.0
+          "net_buy_value_twd": 2298583390.0
         },
         {
-          "code": "2376",
-          "name": "技嘉",
-          "net_buy_value_twd": 561554532.0
+          "code": "6669",
+          "name": "緯穎",
+          "net_buy_value_twd": 1137197250.0
+        },
+        {
+          "code": "3706",
+          "name": "神達",
+          "net_buy_value_twd": 626354527.0
         }
       ]
     }
