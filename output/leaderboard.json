@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-29",
-  "qualified_count": 148,
-  "vetoed_count": 58,
+  "report_date": "2026-12-30",
+  "qualified_count": 149,
+  "vetoed_count": 87,
   "ranked_count": 10,
   "thresholds": {
     "lookback_days": 20,
@@ -27,569 +27,653 @@
   ],
   "vetoed": [
     {
+      "code": "4938",
+      "name": "和碩",
+      "reason": "量能2.1倍（>2.0倍）",
+      "total_score": 84.61
+    },
+    {
       "code": "2451",
       "name": "創見",
-      "reason": "量能0.5倍（<0.7倍）",
-      "total_score": 84.0
-    },
-    {
-      "code": "3029",
-      "name": "零壹",
-      "reason": "量能0.5倍（<0.7倍）",
-      "total_score": 84.0
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "reason": "量能0.6倍（<0.7倍）",
+      "reason": "量能0.3倍（<0.7倍）",
       "total_score": 84.0
     },
     {
       "code": "5388",
       "name": "中磊",
-      "reason": "量能0.7倍（<0.7倍）",
+      "reason": "量能0.1倍（<0.7倍）",
       "total_score": 84.0
     },
     {
-      "code": "3702",
-      "name": "大聯大",
-      "reason": "量能0.5倍（<0.7倍）",
-      "total_score": 83.2
-    },
-    {
-      "code": "6446",
-      "name": "藥華藥",
+      "code": "7750",
+      "name": "新代",
       "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 81.98
+      "total_score": 84.0
     },
     {
-      "code": "6526",
-      "name": "達發",
-      "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 81.27
+      "code": "2603",
+      "name": "長榮",
+      "reason": "量能2.5倍（>2.0倍）",
+      "total_score": 80.66
     },
     {
-      "code": "3533",
-      "name": "嘉澤",
+      "code": "2345",
+      "name": "智邦",
       "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 81.22
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 79.47
+      "total_score": 80.33
     },
     {
       "code": "2382",
       "name": "廣達",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 78.9
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 79.92
     },
     {
-      "code": "1216",
-      "name": "統一",
+      "code": "1476",
+      "name": "儒鴻",
       "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 76.5
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 76.34
-    },
-    {
-      "code": "1519",
-      "name": "華城",
-      "reason": "量能2.3倍（>2.0倍）",
-      "total_score": 75.56
-    },
-    {
-      "code": "2376",
-      "name": "技嘉",
-      "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 75.16
-    },
-    {
-      "code": "2887",
-      "name": "台新新光金",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 73.71
-    },
-    {
-      "code": "6285",
-      "name": "啟碁",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 70.0
-    },
-    {
-      "code": "6919",
-      "name": "康霈*",
-      "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 70.0
+      "total_score": 78.21
     },
     {
       "code": "3706",
       "name": "神達",
       "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 69.75
+      "total_score": 77.0
     },
     {
-      "code": "2634",
-      "name": "漢翔",
+      "code": "2376",
+      "name": "技嘉",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 76.77
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
       "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 68.85
+      "total_score": 76.53
     },
     {
-      "code": "4938",
-      "name": "和碩",
-      "reason": "量能3.7倍（>2.0倍）",
-      "total_score": 64.11
+      "code": "2887",
+      "name": "台新新光金",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 74.81
     },
     {
-      "code": "6415",
-      "name": "矽力*-KY",
+      "code": "2409",
+      "name": "友達",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 71.64
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "reason": "量能0.3倍（<0.7倍）",
+      "total_score": 70.0
+    },
+    {
+      "code": "2404",
+      "name": "漢唐",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 69.69
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 68.8
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 68.77
+    },
+    {
+      "code": "2492",
+      "name": "華新科",
+      "reason": "量能0.7倍（<0.7倍）",
+      "total_score": 68.51
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "reason": "量能0.4倍（<0.7倍）",
+      "total_score": 66.78
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 63.0
+    },
+    {
+      "code": "2360",
+      "name": "致茂",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 62.93
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
       "reason": "量能0.5倍（<0.7倍）",
-      "total_score": 62.66
-    },
-    {
-      "code": "2885",
-      "name": "元大金",
-      "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 60.4
-    },
-    {
-      "code": "2603",
-      "name": "長榮",
-      "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 54.82
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "reason": "量能0.3倍（<0.7倍）",
-      "total_score": 53.46
-    },
-    {
-      "code": "6505",
-      "name": "台塑化",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 52.4
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 50.8
-    },
-    {
-      "code": "6531",
-      "name": "愛普*",
-      "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 50.26
-    },
-    {
-      "code": "2882",
-      "name": "國泰金",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 50.18
-    },
-    {
-      "code": "9933",
-      "name": "中鼎",
-      "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 50.01
-    },
-    {
-      "code": "2886",
-      "name": "兆豐金",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 49.46
-    },
-    {
-      "code": "2881",
-      "name": "富邦金",
-      "reason": "量能0.3倍（<0.7倍）",
-      "total_score": 49.39
+      "total_score": 61.78
     },
     {
       "code": "2395",
       "name": "研華",
       "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 47.97
+      "total_score": 61.15
+    },
+    {
+      "code": "6505",
+      "name": "台塑化",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 61.03
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 60.0
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "reason": "量能0.7倍（<0.7倍）",
+      "total_score": 59.55
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 56.55
+    },
+    {
+      "code": "3026",
+      "name": "禾伸堂",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 54.89
+    },
+    {
+      "code": "6415",
+      "name": "矽力*-KY",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 54.43
+    },
+    {
+      "code": "6239",
+      "name": "力成",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 53.64
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 52.52
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 50.85
+    },
+    {
+      "code": "2886",
+      "name": "兆豐金",
+      "reason": "量能0.4倍（<0.7倍）",
+      "total_score": 50.65
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "reason": "量能0.7倍（<0.7倍）",
+      "total_score": 50.16
+    },
+    {
+      "code": "1795",
+      "name": "美時",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 49.0
+    },
+    {
+      "code": "6919",
+      "name": "康霈*",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 49.0
+    },
+    {
+      "code": "6672",
+      "name": "騰輝電子-KY",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 48.48
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "reason": "量能0.4倍（<0.7倍）",
+      "total_score": 47.24
     },
     {
       "code": "2880",
       "name": "華南金",
       "reason": "量能0.3倍（<0.7倍）",
-      "total_score": 47.72
+      "total_score": 46.67
     },
     {
-      "code": "2360",
-      "name": "致茂",
-      "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 47.06
-    },
-    {
-      "code": "2891",
-      "name": "中信金",
-      "reason": "量能0.3倍（<0.7倍）",
-      "total_score": 46.75
-    },
-    {
-      "code": "4919",
-      "name": "新唐",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 46.0
-    },
-    {
-      "code": "3605",
-      "name": "宏致",
+      "code": "2634",
+      "name": "漢翔",
       "reason": "量能0.5倍（<0.7倍）",
-      "total_score": 43.43
+      "total_score": 45.75
     },
     {
-      "code": "2059",
-      "name": "川湖",
-      "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 42.97
-    },
-    {
-      "code": "2377",
-      "name": "微星",
-      "reason": "量能2.1倍（>2.0倍）",
-      "total_score": 42.15
-    },
-    {
-      "code": "3711",
-      "name": "日月光投控",
-      "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 39.45
-    },
-    {
-      "code": "2049",
-      "name": "上銀",
-      "reason": "近5日融資累計增加3627張（>3000張）",
-      "total_score": 39.0
-    },
-    {
-      "code": "2883",
-      "name": "凱基金",
-      "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 37.76
-    },
-    {
-      "code": "8033",
-      "name": "雷虎",
-      "reason": "量能0.3倍（<0.7倍）",
-      "total_score": 37.5
-    },
-    {
-      "code": "3035",
-      "name": "智原",
+      "code": "6446",
+      "name": "藥華藥",
       "reason": "量能0.5倍（<0.7倍）",
-      "total_score": 37.3
+      "total_score": 45.08
     },
     {
-      "code": "6271",
-      "name": "同欣電",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 36.36
+      "code": "2324",
+      "name": "仁寶",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 44.54
+    },
+    {
+      "code": "3008",
+      "name": "大立光",
+      "reason": "量能0.7倍（<0.7倍）",
+      "total_score": 44.26
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "reason": "量能0.7倍（<0.7倍）",
+      "total_score": 43.03
+    },
+    {
+      "code": "3034",
+      "name": "聯詠",
+      "reason": "量能0.7倍（<0.7倍）",
+      "total_score": 41.97
     },
     {
       "code": "3715",
       "name": "定穎投控",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 41.47
+    },
+    {
+      "code": "1802",
+      "name": "台玻",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 41.25
+    },
+    {
+      "code": "6456",
+      "name": "GIS-KY",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 40.63
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
       "reason": "量能0.5倍（<0.7倍）",
-      "total_score": 36.04
+      "total_score": 40.25
     },
     {
-      "code": "2413",
-      "name": "環科",
-      "reason": "量能0.3倍（<0.7倍）",
-      "total_score": 34.63
+      "code": "2359",
+      "name": "所羅門",
+      "reason": "量能0.4倍（<0.7倍）",
+      "total_score": 40.0
     },
     {
-      "code": "5269",
-      "name": "祥碩",
-      "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 34.56
+      "code": "2367",
+      "name": "燿華",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 39.86
     },
     {
-      "code": "2368",
-      "name": "金像電",
-      "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 34.0
+      "code": "6213",
+      "name": "聯茂",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 39.11
     },
     {
-      "code": "3701",
-      "name": "大眾控",
-      "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 32.94
+      "code": "2049",
+      "name": "上銀",
+      "reason": "近5日融資累計增加3158張（>3000張）；量能0.4倍（<0.7倍）",
+      "total_score": 39.0
     },
     {
       "code": "2884",
       "name": "玉山金",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 28.03
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 37.8
+    },
+    {
+      "code": "2881",
+      "name": "富邦金",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 36.91
+    },
+    {
+      "code": "2455",
+      "name": "全新",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 36.5
+    },
+    {
+      "code": "1560",
+      "name": "中砂",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 36.44
+    },
+    {
+      "code": "3406",
+      "name": "玉晶光",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 36.31
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 34.0
+    },
+    {
+      "code": "6271",
+      "name": "同欣電",
+      "reason": "量能0.3倍（<0.7倍）",
+      "total_score": 33.92
+    },
+    {
+      "code": "3450",
+      "name": "聯鈞",
+      "reason": "量能2.2倍（>2.0倍）",
+      "total_score": 33.89
     },
     {
       "code": "3661",
       "name": "世芯-KY",
       "reason": "量能0.7倍（<0.7倍）",
-      "total_score": 20.72
+      "total_score": 33.08
+    },
+    {
+      "code": "6531",
+      "name": "愛普*",
+      "reason": "量能0.7倍（<0.7倍）",
+      "total_score": 31.99
+    },
+    {
+      "code": "3532",
+      "name": "台勝科",
+      "reason": "量能5.3倍（>2.0倍）",
+      "total_score": 31.08
+    },
+    {
+      "code": "2355",
+      "name": "敬鵬",
+      "reason": "量能0.4倍（<0.7倍）",
+      "total_score": 29.04
+    },
+    {
+      "code": "2374",
+      "name": "佳能",
+      "reason": "量能0.2倍（<0.7倍）",
+      "total_score": 25.0
+    },
+    {
+      "code": "4576",
+      "name": "大銀微系統",
+      "reason": "量能0.4倍（<0.7倍）",
+      "total_score": 25.0
+    },
+    {
+      "code": "4919",
+      "name": "新唐",
+      "reason": "量能0.4倍（<0.7倍）",
+      "total_score": 25.0
+    },
+    {
+      "code": "7765",
+      "name": "中華資安",
+      "reason": "量能0.1倍（<0.7倍）",
+      "total_score": 25.0
+    },
+    {
+      "code": "3167",
+      "name": "大量",
+      "reason": "量能0.6倍（<0.7倍）",
+      "total_score": 24.72
+    },
+    {
+      "code": "8033",
+      "name": "雷虎",
+      "reason": "量能0.4倍（<0.7倍）",
+      "total_score": 24.15
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "reason": "量能0.7倍（<0.7倍）",
+      "total_score": 24.0
+    },
+    {
+      "code": "8150",
+      "name": "南茂",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 23.72
+    },
+    {
+      "code": "2316",
+      "name": "楠梓電",
+      "reason": "量能0.4倍（<0.7倍）",
+      "total_score": 23.45
+    },
+    {
+      "code": "3029",
+      "name": "零壹",
+      "reason": "量能2.5倍（>2.0倍）",
+      "total_score": 23.0
+    },
+    {
+      "code": "3035",
+      "name": "智原",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 22.48
     },
     {
       "code": "1590",
       "name": "亞德客-KY",
       "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 19.72
+      "total_score": 19.92
     },
     {
-      "code": "2355",
-      "name": "敬鵬",
-      "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 16.74
+      "code": "4977",
+      "name": "眾達-KY",
+      "reason": "量能3.8倍（>2.0倍）",
+      "total_score": 16.57
     },
     {
-      "code": "5871",
-      "name": "中租-KY",
+      "code": "3711",
+      "name": "日月光投控",
       "reason": "量能0.6倍（<0.7倍）",
-      "total_score": 16.32
+      "total_score": 16.1
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 15.94
+    },
+    {
+      "code": "5269",
+      "name": "祥碩",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 14.34
     },
     {
       "code": "4916",
       "name": "事欣科",
       "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 16.13
+      "total_score": 14.3
     },
     {
-      "code": "2890",
-      "name": "永豐金",
-      "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 15.07
+      "code": "2891",
+      "name": "中信金",
+      "reason": "量能0.3倍（<0.7倍）",
+      "total_score": 13.64
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "reason": "量能0.7倍（<0.7倍）",
+      "total_score": 13.27
+    },
+    {
+      "code": "2413",
+      "name": "環科",
+      "reason": "量能0.3倍（<0.7倍）",
+      "total_score": 11.54
     },
     {
       "code": "2465",
       "name": "麗臺",
       "reason": "量能0.4倍（<0.7倍）",
-      "total_score": 12.62
+      "total_score": 10.44
+    },
+    {
+      "code": "7769",
+      "name": "鴻勁",
+      "reason": "量能0.5倍（<0.7倍）",
+      "total_score": 10.0
     }
   ],
   "ranking": [
     {
-      "code": "3023",
-      "name": "信邦",
-      "total_score": 100.0,
+      "code": "2615",
+      "name": "萬海",
+      "total_score": 98.81,
       "dimensions": {
         "institutional_streak": {
           "weight": 0.35,
           "score": 100,
-          "fact": "外資連8日買超"
+          "fact": "外資連9日買超"
         },
         "buy_without_retail_follow": {
           "weight": 0.3,
           "score": 100.0,
-          "fact": "法人買超1203張、融資減150張"
+          "fact": "法人買超4975張、融資減926張"
         },
         "mild_volume_uptrend": {
           "weight": 0.2,
           "score": 100,
-          "fact": "量能1.4倍、近5日收盤走高"
+          "fact": "量能1.5倍、近5日收盤走高"
         },
         "relative_strength": {
           "weight": 0.15,
-          "score": 100.0,
-          "fact": "強於大盤22.3個百分點（個股20.9% vs 大盤-1.4%）"
+          "score": 92.06,
+          "fact": "強於大盤16.8個百分點（個股11.9% vs 大盤-5.0%）"
         }
       },
-      "close": 323.5,
-      "change_pct": 4.69,
-      "avg_value_20d": 645944900.0
+      "close": 108.5,
+      "change_pct": 2.84,
+      "avg_value_20d": 1463431015.0
     },
     {
-      "code": "2301",
-      "name": "光寶科",
-      "total_score": 99.63,
+      "code": "2466",
+      "name": "冠西電",
+      "total_score": 96.46,
       "dimensions": {
         "institutional_streak": {
           "weight": 0.35,
           "score": 100,
-          "fact": "投信連9日買超"
+          "fact": "外資連4日買超"
         },
         "buy_without_retail_follow": {
           "weight": 0.3,
           "score": 100.0,
-          "fact": "法人買超3941張、融資減436張"
+          "fact": "法人買超746張、融資減628張"
         },
         "mild_volume_uptrend": {
           "weight": 0.2,
-          "score": 100,
-          "fact": "量能1.3倍、近5日收盤走高"
+          "score": 85.74,
+          "fact": "量能1.9倍、近5日收盤走高"
         },
         "relative_strength": {
           "weight": 0.15,
-          "score": 97.51,
-          "fact": "強於大盤19.0個百分點（個股17.6% vs 大盤-1.4%）"
+          "score": 95.44,
+          "fact": "強於大盤18.2個百分點（個股13.2% vs 大盤-5.0%）"
         }
       },
-      "close": 230.0,
-      "change_pct": 6.73,
-      "avg_value_20d": 3359053707.0
-    },
-    {
-      "code": "2313",
-      "name": "華通",
-      "total_score": 94.13,
-      "dimensions": {
-        "institutional_streak": {
-          "weight": 0.35,
-          "score": 100,
-          "fact": "投信連5日買超"
-        },
-        "buy_without_retail_follow": {
-          "weight": 0.3,
-          "score": 100.0,
-          "fact": "法人買超4003張、融資減895張"
-        },
-        "mild_volume_uptrend": {
-          "weight": 0.2,
-          "score": 100,
-          "fact": "量能1.1倍、近5日收盤走高"
-        },
-        "relative_strength": {
-          "weight": 0.15,
-          "score": 60.85,
-          "fact": "強於大盤4.3個百分點（個股3.0% vs 大盤-1.4%）"
-        }
-      },
-      "close": 190.0,
-      "change_pct": 8.26,
-      "avg_value_20d": 9039704463.0
-    },
-    {
-      "code": "6416",
-      "name": "瑞祺電通",
-      "total_score": 86.0,
-      "dimensions": {
-        "institutional_streak": {
-          "weight": 0.35,
-          "score": 60,
-          "fact": "投信連2日買超"
-        },
-        "buy_without_retail_follow": {
-          "weight": 0.3,
-          "score": 100.0,
-          "fact": "法人買超5259張、融資減531張"
-        },
-        "mild_volume_uptrend": {
-          "weight": 0.2,
-          "score": 100,
-          "fact": "量能1.7倍、近5日收盤走高"
-        },
-        "relative_strength": {
-          "weight": 0.15,
-          "score": 100.0,
-          "fact": "強於大盤100.9個百分點（個股99.5% vs 大盤-1.4%）"
-        }
-      },
-      "close": 208.5,
-      "change_pct": 7.2,
-      "avg_value_20d": 1361215187.0
-    },
-    {
-      "code": "3443",
-      "name": "創意",
-      "total_score": 84.0,
-      "dimensions": {
-        "institutional_streak": {
-          "weight": 0.35,
-          "score": 100,
-          "fact": "外資連6日買超"
-        },
-        "buy_without_retail_follow": {
-          "weight": 0.3,
-          "score": 100.0,
-          "fact": "法人買超669張、融資減120張"
-        },
-        "mild_volume_uptrend": {
-          "weight": 0.2,
-          "score": 20,
-          "fact": "量能0.8倍、近5日收盤未走高"
-        },
-        "relative_strength": {
-          "weight": 0.15,
-          "score": 100.0,
-          "fact": "強於大盤31.5個百分點（個股30.2% vs 大盤-1.4%）"
-        }
-      },
-      "close": 6625.0,
-      "change_pct": 9.96,
-      "avg_value_20d": 15626516489.0
+      "close": 450.0,
+      "change_pct": 9.76,
+      "avg_value_20d": 1322645390.0
     },
     {
       "code": "2609",
       "name": "陽明",
-      "total_score": 83.87,
+      "total_score": 95.3,
       "dimensions": {
         "institutional_streak": {
           "weight": 0.35,
           "score": 100,
-          "fact": "投信連9日買超"
+          "fact": "投信連10日買超"
         },
         "buy_without_retail_follow": {
           "weight": 0.3,
           "score": 100.0,
-          "fact": "法人買超12752張、融資減620張"
+          "fact": "法人買超18780張、融資減803張"
         },
         "mild_volume_uptrend": {
           "weight": 0.2,
-          "score": 35.36,
-          "fact": "量能0.8倍、近5日收盤走高"
+          "score": 81.77,
+          "fact": "量能2.0倍、近5日收盤走高"
         },
         "relative_strength": {
           "weight": 0.15,
-          "score": 78.66,
-          "fact": "強於大盤11.5個百分點（個股10.1% vs 大盤-1.4%）"
+          "score": 92.95,
+          "fact": "強於大盤17.2個百分點（個股12.2% vs 大盤-5.0%）"
         }
       },
-      "close": 61.0,
-      "change_pct": 1.84,
-      "avg_value_20d": 614170549.0
+      "close": 62.5,
+      "change_pct": 2.46,
+      "avg_value_20d": 642353582.0
     },
     {
-      "code": "3653",
-      "name": "健策",
-      "total_score": 83.85,
+      "code": "2357",
+      "name": "華碩",
+      "total_score": 93.54,
       "dimensions": {
         "institutional_streak": {
           "weight": 0.35,
-          "score": 60,
-          "fact": "投信連2日買超"
+          "score": 100,
+          "fact": "投信連4日買超"
         },
         "buy_without_retail_follow": {
           "weight": 0.3,
           "score": 100.0,
-          "fact": "法人買超341張、融資減286張"
+          "fact": "法人買超1806張、融資減165張"
         },
         "mild_volume_uptrend": {
           "weight": 0.2,
           "score": 100,
-          "fact": "量能1.1倍、近5日收盤走高"
+          "fact": "量能1.0倍、近5日收盤走高"
         },
         "relative_strength": {
           "weight": 0.15,
-          "score": 85.64,
-          "fact": "強於大盤14.3個百分點（個股12.9% vs 大盤-1.4%）"
+          "score": 56.92,
+          "fact": "強於大盤2.8個百分點（個股-2.2% vs 大盤-5.0%）"
         }
       },
-      "close": 5515.0,
-      "change_pct": 7.71,
-      "avg_value_20d": 6916562680.0
+      "close": 800.0,
+      "change_pct": -0.99,
+      "avg_value_20d": 2284142696.0
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "total_score": 82.07,
+      "code": "6416",
+      "name": "瑞祺電通",
+      "total_score": 93.0,
       "dimensions": {
         "institutional_streak": {
           "weight": 0.35,
@@ -599,82 +683,172 @@
         "buy_without_retail_follow": {
           "weight": 0.3,
           "score": 100.0,
-          "fact": "法人買超1059張、融資減258張"
+          "fact": "法人買超5877張、融資減603張"
         },
         "mild_volume_uptrend": {
           "weight": 0.2,
           "score": 100,
-          "fact": "量能1.1倍、近5日收盤走高"
-        },
-        "relative_strength": {
-          "weight": 0.15,
-          "score": 27.1,
-          "fact": "弱於大盤9.2個百分點（個股-10.5% vs 大盤-1.4%）"
-        }
-      },
-      "close": 2510.0,
-      "change_pct": 3.08,
-      "avg_value_20d": 8776410747.0
-    },
-    {
-      "code": "3045",
-      "name": "台灣大",
-      "total_score": 81.48,
-      "dimensions": {
-        "institutional_streak": {
-          "weight": 0.35,
-          "score": 100,
-          "fact": "外資連19日買超"
-        },
-        "buy_without_retail_follow": {
-          "weight": 0.3,
-          "score": 99.04,
-          "fact": "法人買超6492張、融資增62張"
-        },
-        "mild_volume_uptrend": {
-          "weight": 0.2,
-          "score": 40,
-          "fact": "量能1.0倍、近5日收盤未走高"
-        },
-        "relative_strength": {
-          "weight": 0.15,
-          "score": 58.45,
-          "fact": "強於大盤3.4個百分點（個股2.0% vs 大盤-1.4%）"
-        }
-      },
-      "close": 126.0,
-      "change_pct": 1.61,
-      "avg_value_20d": 1372544632.0
-    },
-    {
-      "code": "2379",
-      "name": "瑞昱",
-      "total_score": 81.24,
-      "dimensions": {
-        "institutional_streak": {
-          "weight": 0.35,
-          "score": 100,
-          "fact": "外資連11日買超"
-        },
-        "buy_without_retail_follow": {
-          "weight": 0.3,
-          "score": 90.81,
-          "fact": "法人買超6574張、融資增604張"
-        },
-        "mild_volume_uptrend": {
-          "weight": 0.2,
-          "score": 20,
-          "fact": "量能0.8倍、近5日收盤走高"
+          "fact": "量能1.7倍、近5日收盤走高"
         },
         "relative_strength": {
           "weight": 0.15,
           "score": 100.0,
-          "fact": "強於大盤21.9個百分點（個股20.5% vs 大盤-1.4%）"
+          "fact": "強於大盤113.0個百分點（個股108.0% vs 大盤-5.0%）"
         }
       },
-      "close": 910.0,
-      "change_pct": 2.25,
-      "avg_value_20d": 5167382286.0
+      "close": 220.5,
+      "change_pct": 5.76,
+      "avg_value_20d": 1634607880.0
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "total_score": 83.23,
+      "dimensions": {
+        "institutional_streak": {
+          "weight": 0.35,
+          "score": 100,
+          "fact": "投信連10日買超"
+        },
+        "buy_without_retail_follow": {
+          "weight": 0.3,
+          "score": 100.0,
+          "fact": "法人買超4435張、融資減292張"
+        },
+        "mild_volume_uptrend": {
+          "weight": 0.2,
+          "score": 30.52,
+          "fact": "量能0.8倍、近5日收盤走高"
+        },
+        "relative_strength": {
+          "weight": 0.15,
+          "score": 80.83,
+          "fact": "強於大盤12.3個百分點（個股7.4% vs 大盤-5.0%）"
+        }
+      },
+      "close": 226.0,
+      "change_pct": -1.74,
+      "avg_value_20d": 3335917943.0
+    },
+    {
+      "code": "1216",
+      "name": "統一",
+      "total_score": 83.07,
+      "dimensions": {
+        "institutional_streak": {
+          "weight": 0.35,
+          "score": 100,
+          "fact": "外資連10日買超"
+        },
+        "buy_without_retail_follow": {
+          "weight": 0.3,
+          "score": 100.0,
+          "fact": "法人買超3794張、融資減64張"
+        },
+        "mild_volume_uptrend": {
+          "weight": 0.2,
+          "score": 42.56,
+          "fact": "量能0.9倍、近5日收盤走高"
+        },
+        "relative_strength": {
+          "weight": 0.15,
+          "score": 63.71,
+          "fact": "強於大盤5.5個百分點（個股0.5% vs 大盤-5.0%）"
+        }
+      },
+      "close": 78.0,
+      "change_pct": 1.43,
+      "avg_value_20d": 744760492.0
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
+      "total_score": 82.38,
+      "dimensions": {
+        "institutional_streak": {
+          "weight": 0.35,
+          "score": 100,
+          "fact": "外資連20日買超"
+        },
+        "buy_without_retail_follow": {
+          "weight": 0.3,
+          "score": 100.0,
+          "fact": "法人買超2435張、融資減171張"
+        },
+        "mild_volume_uptrend": {
+          "weight": 0.2,
+          "score": 33.29,
+          "fact": "量能0.8倍、近5日收盤走高"
+        },
+        "relative_strength": {
+          "weight": 0.15,
+          "score": 71.46,
+          "fact": "強於大盤8.6個百分點（個股3.6% vs 大盤-5.0%）"
+        }
+      },
+      "close": 129.0,
+      "change_pct": 2.38,
+      "avg_value_20d": 1359263583.0
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "total_score": 81.35,
+      "dimensions": {
+        "institutional_streak": {
+          "weight": 0.35,
+          "score": 60,
+          "fact": "投信連2日買超"
+        },
+        "buy_without_retail_follow": {
+          "weight": 0.3,
+          "score": 84.51,
+          "fact": "法人買超1272張、融資增197張"
+        },
+        "mild_volume_uptrend": {
+          "weight": 0.2,
+          "score": 100,
+          "fact": "量能1.5倍、近5日收盤走高"
+        },
+        "relative_strength": {
+          "weight": 0.15,
+          "score": 100.0,
+          "fact": "強於大盤27.2個百分點（個股22.2% vs 大盤-5.0%）"
+        }
+      },
+      "close": 650.0,
+      "change_pct": -3.13,
+      "avg_value_20d": 1290826678.0
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "total_score": 79.66,
+      "dimensions": {
+        "institutional_streak": {
+          "weight": 0.35,
+          "score": 100,
+          "fact": "投信連4日買超"
+        },
+        "buy_without_retail_follow": {
+          "weight": 0.3,
+          "score": 100.0,
+          "fact": "法人買超3561張、融資減1124張"
+        },
+        "mild_volume_uptrend": {
+          "weight": 0.2,
+          "score": 35.13,
+          "fact": "量能0.8倍、近5日收盤走高"
+        },
+        "relative_strength": {
+          "weight": 0.15,
+          "score": 50.91,
+          "fact": "強於大盤0.4個百分點（個股-4.6% vs 大盤-5.0%）"
+        }
+      },
+      "close": 2175.0,
+      "change_pct": 1.64,
+      "avg_value_20d": 68174549935.0
     }
   ]
 }

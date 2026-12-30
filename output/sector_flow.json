@@ -1,66 +1,66 @@
 {
-  "report_date": "2026-12-29",
+  "report_date": "2026-12-30",
   "sectors": [
     {
       "sector": "半導體",
-      "net_buy_value_twd": 20697140010.0,
+      "net_buy_value_twd": 6214524173.0,
       "stocks": [
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "net_buy_value_twd": 6779312925.0
-        },
-        {
-          "code": "2408",
-          "name": "南亞科",
-          "net_buy_value_twd": 2169061862.0
-        },
         {
           "code": "2330",
           "name": "台積電",
-          "net_buy_value_twd": 2115062580.0
+          "net_buy_value_twd": 3528295875.0
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "net_buy_value_twd": 952625040.0
+        },
+        {
+          "code": "2344",
+          "name": "華邦電",
+          "net_buy_value_twd": 619331076.0
+        }
+      ]
+    },
+    {
+      "sector": "航運",
+      "net_buy_value_twd": 3402033736.0,
+      "stocks": [
+        {
+          "code": "2603",
+          "name": "長榮",
+          "net_buy_value_twd": 2016765520.0
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "net_buy_value_twd": 613137250.0
+        },
+        {
+          "code": "2615",
+          "name": "萬海",
+          "net_buy_value_twd": 225505966.0
         }
       ]
     },
     {
       "sector": "電子零組件",
-      "net_buy_value_twd": 8473222712.0,
+      "net_buy_value_twd": 1656289687.0,
       "stocks": [
         {
-          "code": "3037",
-          "name": "欣興",
-          "net_buy_value_twd": 1958537632.0
+          "code": "6213",
+          "name": "聯茂",
+          "net_buy_value_twd": 506334240.0
         },
         {
-          "code": "2313",
-          "name": "華通",
-          "net_buy_value_twd": 1588266050.0
+          "code": "3653",
+          "name": "健策",
+          "net_buy_value_twd": 401674980.0
         },
         {
-          "code": "2327",
-          "name": "國巨*",
-          "net_buy_value_twd": 1412944412.0
-        }
-      ]
-    },
-    {
-      "sector": "電腦及週邊設備",
-      "net_buy_value_twd": 5846757723.0,
-      "stocks": [
-        {
-          "code": "2301",
-          "name": "光寶科",
-          "net_buy_value_twd": 1255667290.0
-        },
-        {
-          "code": "3231",
-          "name": "緯創",
-          "net_buy_value_twd": 601789511.0
-        },
-        {
-          "code": "6669",
-          "name": "緯穎",
-          "net_buy_value_twd": 582193440.0
+          "code": "3026",
+          "name": "禾伸堂",
+          "net_buy_value_twd": 229253342.0
         }
       ]
     }
